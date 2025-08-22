@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Post</title>
+</head>
+<body>
+   <header>
+    <h1>Welcome to my Blog</h1>
+   </header> 
+   <!--Navigation links-->
+   <nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+       <li><a href="#about">About</a></li>
+        <li><a href="#post">Blog Post</a></li>
+        <li><a href="#contact">Contact</a></li>  
+    </ul>
+   </nav>
+
+   <main>
+    <section id="about">
+        <h2>our Story</h2>
+        <p>
+            This section contains some introductory text about us.
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Unde aliquid qui facilis incidunt reprehenderit harum explicabo, iusto ad eos et, deleniti natus corporis, illo velit.
+        </p>
+    </section>
+   <!-- Blog post content---->
+    <article id="post">
+<h2>
+    My recent blog post
+</h2>
+<p>This article contains a piece of content from a news article.
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus atque quae est perferendis dicta autem incidunt dolor quos. Sit obcaecati quas, eum velit facere repellendus molestias? Architecto alias incidunt vitae.
+</p>
+    </article>
+
+    <section id="contact">
+<h3>Give us your feedback</h3>
+<form action="#" method="post">
+    <!-- Text input for Name---->
+     <label for="name">Your Name:</label>
+     <br>
+     <input type="text" name="name" id="name" placeholder="E.g. Jamie Smith" required minlength="3" maxlength="50">
+<br><br>
+<label for ="email"> your email</label>
+<input type="email" name="email" id="email" required>
+<br><br>
+<!--Phone number format - 123-456-7896  or can give placeholder-->
+<!--Regular expressions-->
+<label for="phone">your phone number(e.g,
+    123-456-7896)
+</label>
+<br>
+<!--T\d {3} is format -->
+<input type="tel"name="phone"id="phone" pattern="\d{3-\d{3}-\d{4}}"
+placeholder="123-456-7896">
+
+<label for="website">your website:(optional)</label>
+<br>
+<input type="url" name="url" id="url" placeholder="http://www.example.com">
+
+<!--Text input for feedback-->
+<label for="feedback">Your Thoughts</label>
+<br>
+<textarea name="feedback" id="feedback" cols="30" rows="5"></textarea>
+<br><br>
+<!-- Rate thier experience-->
+ <p>How would you rate this blog?</p>
+ <input type="radio" name="rating" id="good" value="good" required checked>
+ <label for="good">Good</label>
+ <br>
+
+  <input type="radio" name="rating" id="neutral" value="neutral" required>
+ <label for="neutral">Neutral</label>
+ <br>
+
+ <input type="radio" name="rating" id="bad" value="bad" required>
+ <label for="bad">Bad</label>
+ <br><br>
+ <!--Newsletter sign up-->
+ <input type="checkbox" name="newsletter" id="newsletter" value="yes" checked>
+ <label for="newsletter">Signup for our newsletter</label>
+ <br><br>
+<!-- Newsletter Topic-->
+ <label for="topic">Choose a topic</label>
+ <br>
+ <select name="topic" id="topic">
+    <option value="">--please choose an option</option>
+    <option value="general">General</option>
+    <option value="suggestions">Suggestions</option>
+    <option value="questions">Questions</option>
+ </select>
+ <br><br>
+ 
+<button type="submit"> Submit Feedback</button>
+</form>
+    </section>
+   </main>
+   <footer>
+    <p>&copy; 2025 My Blog Post. All rights reserved. </p>
+   </footer>
+</body>
+</html>
